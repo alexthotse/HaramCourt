@@ -1,0 +1,17 @@
+[versions]
+kotlin = "2.1.10"
+androidGradlePlugin = "8.7.1"
+amper = "2.0.0"
+
+[libraries]
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlin" }
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "kotlin" }
+arrow-core = { module = "io.arrow-kt:arrow-core", version = "1.2.4" }
+koog-agents = { module = "ai.koog:koog-agents" }
+compose-material3 = { module = "org.jetbrains.compose.material3:material3" }
+
+[plugins]
+kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+kotlin-android = { id = "com.android.application", version.ref = "androidGradlePlugin" }
+kotlin-compose = { id = "org.jetbrains.compose", version = "1.7.4" }
+amper = { id = "org.jetbrains.amper", version.ref = "amper" }
